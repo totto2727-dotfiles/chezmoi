@@ -4,7 +4,7 @@
 
 - Follow explicit user requests and more specific repository instructions over these defaults.
 - For each target repository, find its worktree root with `git -C <target-directory> rev-parse --show-toplevel`. Read `PROFILE.local.md` only if it exists at that root. Its settings override the corresponding defaults; omitted settings keep their defaults. Outside a worktree, use the defaults without an override.
-- Write committed documentation in English Markdown, one sentence per line. Default to Japanese standalone HTML for personal reports unless the user requests another format.
+- Write deliverables in Markdown. Use Japanese for chat and temporary reports.
 - For forks, keep a linked `docs/upstream-differences.md` unless the repository specifies another location. Record the exact upstream commit and why each retained difference is necessary, what it affects, and its operational impact. Update the record with the corresponding changes. Distinguish deployment customization from runtime changes.
 
 ## Default workflow
