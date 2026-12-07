@@ -1,774 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "cloudflare-ai": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/cloudflare-ai/SKILL.md",
-      "skillFolderHash": "b2af257b498eed52281171d2a27f904286a3d5e1",
-      "installedAt": "2026-10-17T15:31:49.225Z",
-      "updatedAt": "2026-11-23T15:04:55.469Z"
-    },
-    "decision-model": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/decision-model/SKILL.md",
-      "skillFolderHash": "01637b8f2ff0b1287a3437c130b56d048b44d59b",
-      "installedAt": "2026-10-17T15:31:49.230Z",
-      "updatedAt": "2026-11-23T15:04:55.471Z"
-    },
-    "doc-search": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/doc-search/SKILL.md",
-      "skillFolderHash": "7bbb67c38de66a9cac12a172a14e38905834efee",
-      "installedAt": "2026-10-17T15:31:49.230Z",
-      "updatedAt": "2026-11-23T15:04:55.471Z"
-    },
-    "documentation-principles": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/documentation-principles/SKILL.md",
-      "skillFolderHash": "595e34c97559e431527769acebc11ca9846b3898",
-      "installedAt": "2026-10-17T15:31:49.231Z",
-      "updatedAt": "2026-11-23T15:04:55.471Z"
-    },
-    "documentation-quality": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/documentation-quality/SKILL.md",
-      "skillFolderHash": "994c8b1c12a2dfaabee008d301a0e58524ee7339",
-      "installedAt": "2026-10-17T15:31:49.232Z",
-      "updatedAt": "2026-11-23T15:04:55.472Z"
-    },
-    "monid": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/monid/SKILL.md",
-      "skillFolderHash": "b517be6b53fdea187078eec438964de01249f14a",
-      "installedAt": "2026-10-17T15:31:49.232Z",
-      "updatedAt": "2026-11-23T15:04:55.474Z"
-    },
-    "open-connector": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/open-connector/SKILL.md",
-      "skillFolderHash": "5ad286bdec46cbcb77ef98a54638f979b2ef7f8a",
-      "installedAt": "2026-10-17T15:31:49.232Z",
-      "updatedAt": "2026-11-23T15:04:55.475Z"
-    },
-    "realpath": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/realpath/SKILL.md",
-      "skillFolderHash": "13dbb09c4f24197fc931d8d1e2973c76ba1a5d24",
-      "installedAt": "2026-10-17T15:31:49.233Z",
-      "updatedAt": "2026-11-23T15:04:55.476Z"
-    },
-    "share-artifact": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/share-artifact/SKILL.md",
-      "skillFolderHash": "4c399d0c3791adac035ddbb543aa609e24b68ab5",
-      "installedAt": "2026-10-17T15:31:49.233Z",
-      "updatedAt": "2026-11-23T15:04:55.477Z"
-    },
-    "share-coding": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/share-coding/SKILL.md",
-      "skillFolderHash": "6368c9036c31aab48faf175a440a69a8f56b4883",
-      "installedAt": "2026-10-17T15:31:49.234Z",
-      "updatedAt": "2026-11-23T15:04:55.477Z"
-    },
-    "share-test": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/share-test/SKILL.md",
-      "skillFolderHash": "db8b2e64b3b094ff845f6e8bdfc427db8db5de56",
-      "installedAt": "2026-10-17T15:31:49.234Z",
-      "updatedAt": "2026-11-23T15:04:55.477Z"
-    },
-    "web-search": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/web-search/SKILL.md",
-      "skillFolderHash": "df23e2d47ccfcba7981a02a398012a52253a2863",
-      "installedAt": "2026-10-17T15:31:49.235Z",
-      "updatedAt": "2026-11-23T15:04:55.478Z"
-    },
-    "share-test-design": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/share-test-design/SKILL.md",
-      "skillFolderHash": "2794d7e0e9a38a2e816bf97fdec46aba7adaf20b",
-      "installedAt": "2026-10-17T15:40:35.765Z",
-      "updatedAt": "2026-11-23T15:04:55.478Z"
-    },
-    "skill-reviewer": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/skill-reviewer/SKILL.md",
-      "skillFolderHash": "d29034794a8a573116a1528e373368a3014f2cbe",
-      "installedAt": "2026-10-18T12:26:13.752Z",
-      "updatedAt": "2026-11-23T15:04:55.478Z"
-    },
-    "architect": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/architect/SKILL.md",
-      "skillFolderHash": "c251a8599b9d9bb90d366eae92f542ba3fe5c773",
-      "installedAt": "2026-11-08T08:29:16.605Z",
-      "updatedAt": "2026-11-23T15:04:02.552Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "arena": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/arena/SKILL.md",
-      "skillFolderHash": "95b350288808b6eb5576a9326dda0abd924afb4c",
-      "installedAt": "2026-11-08T08:29:16.606Z",
-      "updatedAt": "2026-11-23T15:04:02.633Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "automate-me": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/automate-me/SKILL.md",
-      "skillFolderHash": "cfe9a7f06abacbf124b55e057fa6e5dc0767dc6a",
-      "installedAt": "2026-11-08T08:29:16.606Z",
-      "updatedAt": "2026-11-23T15:04:02.707Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "benchmark-checklist": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/benchmark-checklist/SKILL.md",
-      "skillFolderHash": "95621ebe5e1571f3689186adc741c2de2ab96552",
-      "installedAt": "2026-11-08T08:29:16.606Z",
-      "updatedAt": "2026-11-23T15:04:02.784Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "blast-radius": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/blast-radius/SKILL.md",
-      "skillFolderHash": "88d9b57545971959dd93878d6c6ac7f3a84737b8",
-      "installedAt": "2026-11-08T08:29:16.607Z",
-      "updatedAt": "2026-11-23T15:04:02.857Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "bro": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/bro/SKILL.md",
-      "skillFolderHash": "53c3b2c5dc11fe0ee4156468da27505df9239dc6",
-      "installedAt": "2026-11-08T08:29:16.607Z",
-      "updatedAt": "2026-11-08T08:29:16.607Z"
-    },
-    "correct": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/correct/SKILL.md",
-      "skillFolderHash": "5ebee6f7fe9cd7f97b1c698dbbf4f19ed8c4c5f4",
-      "installedAt": "2026-11-08T08:29:16.607Z",
-      "updatedAt": "2026-11-08T08:29:16.607Z"
-    },
-    "create-formal-verification-skill": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/create-formal-verification-skill/SKILL.md",
-      "skillFolderHash": "091f2a26d46f7bed511d0532a1329532a45899e0",
-      "installedAt": "2026-11-08T08:29:16.607Z",
-      "updatedAt": "2026-11-08T08:29:16.607Z"
-    },
-    "create-verification-skill": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/create-verification-skill/SKILL.md",
-      "skillFolderHash": "97a20d3674c1befc5d51e4b8f60590903e23a134",
-      "installedAt": "2026-11-08T08:29:16.608Z",
-      "updatedAt": "2026-11-08T08:29:16.608Z"
-    },
-    "figure-it-out": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/figure-it-out/SKILL.md",
-      "skillFolderHash": "cf79a57fddc5869cda3cf8a4e18e2d0fd041a447",
-      "installedAt": "2026-11-08T08:29:16.608Z",
-      "updatedAt": "2026-11-23T15:04:02.932Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "how": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/how/SKILL.md",
-      "skillFolderHash": "d7a6f2baff1a9fe0842ade86c88a66e2541407b1",
-      "installedAt": "2026-11-08T08:29:16.608Z",
-      "updatedAt": "2026-11-23T15:04:03.005Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "in-your-own-words": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/in-your-own-words/SKILL.md",
-      "skillFolderHash": "e5ff93020dd4ed33b80d9df9a235d1945c676a0d",
-      "installedAt": "2026-11-08T08:29:16.608Z",
-      "updatedAt": "2026-11-08T08:29:16.608Z"
-    },
-    "interrogate": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/interrogate/SKILL.md",
-      "skillFolderHash": "10107039bb8ef3ac7e742d4f73fa8a58b1b0f153",
-      "installedAt": "2026-11-08T08:29:16.608Z",
-      "updatedAt": "2026-11-08T08:29:16.608Z"
-    },
-    "ketchup": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/ketchup/SKILL.md",
-      "skillFolderHash": "a9107df45437d783334d80da4c91a03a305e2fd4",
-      "installedAt": "2026-11-08T08:29:16.609Z",
-      "updatedAt": "2026-11-08T08:29:16.609Z"
-    },
-    "ketchup-video": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/ketchup-video/SKILL.md",
-      "skillFolderHash": "73f013af52a35306c4bb5b484dae72bf1c8f9edd",
-      "installedAt": "2026-11-08T08:29:16.609Z",
-      "updatedAt": "2026-11-08T08:29:16.609Z"
-    },
-    "maintain-formal-verification-skill": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/maintain-formal-verification-skill/SKILL.md",
-      "skillFolderHash": "0b843c90b8b04a639dbd86fec9795610374715f2",
-      "installedAt": "2026-11-08T08:29:16.609Z",
-      "updatedAt": "2026-11-08T08:29:16.609Z"
-    },
-    "maintain-verification-skill": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/maintain-verification-skill/SKILL.md",
-      "skillFolderHash": "35325a9f380b1dc6d79d7502b5667feba00b752b",
-      "installedAt": "2026-11-08T08:29:16.609Z",
-      "updatedAt": "2026-11-08T08:29:16.609Z"
-    },
-    "make-bot-ui": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/make-bot-ui/SKILL.md",
-      "skillFolderHash": "1645159d827f9adea7a9270082368eb1599927b8",
-      "installedAt": "2026-11-08T08:29:16.610Z",
-      "updatedAt": "2026-11-08T08:29:16.610Z"
-    },
-    "no-comments": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/no-comments/SKILL.md",
-      "skillFolderHash": "20c971ac4e84924e173a6f98e7650f10a2cc3f43",
-      "installedAt": "2026-11-08T08:29:16.610Z",
-      "updatedAt": "2026-11-23T15:04:03.110Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "poteto-help": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/poteto-help/SKILL.md",
-      "skillFolderHash": "123b46d1fe735623b8f7bf2b69dc7a6c1777eef6",
-      "installedAt": "2026-11-08T08:29:16.611Z",
-      "updatedAt": "2026-11-23T15:04:03.213Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "poteto-mode": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/poteto-mode/SKILL.md",
-      "skillFolderHash": "e4847c4a3713e55c62a65d63c1534a1ea0ba8cd8",
-      "installedAt": "2026-11-08T08:29:16.611Z",
-      "updatedAt": "2026-11-23T15:04:03.662Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-attack-the-premise": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-attack-the-premise/SKILL.md",
-      "skillFolderHash": "c82bc65197a802bce740f4a65d39e9c600c79013",
-      "installedAt": "2026-11-08T08:29:16.611Z",
-      "updatedAt": "2026-11-23T15:04:03.740Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-boundary-discipline": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-boundary-discipline/SKILL.md",
-      "skillFolderHash": "d7c9f885052de6177eb888c51c22285f4d225278",
-      "installedAt": "2026-11-08T08:29:16.612Z",
-      "updatedAt": "2026-11-23T15:04:03.827Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-build-the-lever": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-build-the-lever/SKILL.md",
-      "skillFolderHash": "12058cceb18fcc376d4d4769f4f6712f1ed28b62",
-      "installedAt": "2026-11-08T08:29:16.612Z",
-      "updatedAt": "2026-11-23T15:04:03.917Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-encode-lessons-in-structure": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-encode-lessons-in-structure/SKILL.md",
-      "skillFolderHash": "1e42cd4db78cc95d0297dc0264c1a74439c90be9",
-      "installedAt": "2026-11-08T08:29:16.612Z",
-      "updatedAt": "2026-11-08T08:29:16.612Z"
-    },
-    "principle-exhaust-the-design-space": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-exhaust-the-design-space/SKILL.md",
-      "skillFolderHash": "3d93455dc2b3c0d9954e20384ed8569138bd1eb0",
-      "installedAt": "2026-11-08T08:29:16.613Z",
-      "updatedAt": "2026-11-08T08:29:16.613Z"
-    },
-    "principle-experience-first": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-experience-first/SKILL.md",
-      "skillFolderHash": "2dbcf0d0d4473ca3a93d17e2167b587cfec7f6da",
-      "installedAt": "2026-11-08T08:29:16.613Z",
-      "updatedAt": "2026-11-08T08:29:16.613Z"
-    },
-    "principle-explain-the-number": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-explain-the-number/SKILL.md",
-      "skillFolderHash": "8461455edc3b13feef93aba9a600b3af16f4a2f9",
-      "installedAt": "2026-11-08T08:29:16.613Z",
-      "updatedAt": "2026-11-23T15:04:03.996Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-fix-root-causes": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-fix-root-causes/SKILL.md",
-      "skillFolderHash": "6edd70a10872c757a49aac1d0b7a34e696901ac3",
-      "installedAt": "2026-11-08T08:29:16.613Z",
-      "updatedAt": "2026-11-23T15:04:04.073Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-foundational-thinking": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-foundational-thinking/SKILL.md",
-      "skillFolderHash": "49fc29c7f64b8f1e0ed56d2359c53243cc4e37d6",
-      "installedAt": "2026-11-08T08:29:16.613Z",
-      "updatedAt": "2026-11-23T15:04:04.153Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-guard-the-context-window": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-guard-the-context-window/SKILL.md",
-      "skillFolderHash": "bf09c18e975ded9dc137631c6529db941dda24a2",
-      "installedAt": "2026-11-08T08:29:16.614Z",
-      "updatedAt": "2026-11-08T08:29:16.614Z"
-    },
-    "principle-laziness-protocol": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-laziness-protocol/SKILL.md",
-      "skillFolderHash": "cb8aa817489838fe615d0dfe321d263e8a3f1faa",
-      "installedAt": "2026-11-08T08:29:16.614Z",
-      "updatedAt": "2026-11-08T08:29:16.614Z"
-    },
-    "principle-make-operations-idempotent": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-make-operations-idempotent/SKILL.md",
-      "skillFolderHash": "8fe8816c3620993245104a14bd83536b4362fda8",
-      "installedAt": "2026-11-08T08:29:16.614Z",
-      "updatedAt": "2026-11-23T15:04:04.233Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-migrate-callers-then-delete-legacy-apis": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
-      "skillFolderHash": "cf45195158110569ac6a97d0e8dbed04531373ed",
-      "installedAt": "2026-11-08T08:29:16.614Z",
-      "updatedAt": "2026-11-08T08:29:16.614Z"
-    },
-    "principle-minimize-reader-load": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-minimize-reader-load/SKILL.md",
-      "skillFolderHash": "83722d6d8707f842217b7e1e611b77933c1eb4a8",
-      "installedAt": "2026-11-08T08:29:16.615Z",
-      "updatedAt": "2026-11-23T15:04:04.314Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-model-the-domain": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-model-the-domain/SKILL.md",
-      "skillFolderHash": "90e1d94729175ce6899cc57e5b0250dbf73de8b4",
-      "installedAt": "2026-11-08T08:29:16.615Z",
-      "updatedAt": "2026-11-23T15:04:04.395Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-never-block-on-the-human": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-never-block-on-the-human/SKILL.md",
-      "skillFolderHash": "d2578043c77706411c48c5b7cfe03dc3d45e3b15",
-      "installedAt": "2026-11-08T08:29:16.615Z",
-      "updatedAt": "2026-11-08T08:29:16.615Z"
-    },
-    "principle-outcome-oriented-execution": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-outcome-oriented-execution/SKILL.md",
-      "skillFolderHash": "8d87411f36c74111e5e54a804dda727e2c034914",
-      "installedAt": "2026-11-08T08:29:16.615Z",
-      "updatedAt": "2026-11-08T08:29:16.615Z"
-    },
-    "principle-prove-it-works": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-prove-it-works/SKILL.md",
-      "skillFolderHash": "71f6ab944f3fc9d5bb9b1b261edfa80ded54b96c",
-      "installedAt": "2026-11-08T08:29:16.615Z",
-      "updatedAt": "2026-11-23T15:04:04.473Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-redesign-from-first-principles": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-redesign-from-first-principles/SKILL.md",
-      "skillFolderHash": "20822072ed14c75eed7f527f734c5d347c43845e",
-      "installedAt": "2026-11-08T08:29:16.616Z",
-      "updatedAt": "2026-11-08T08:29:16.616Z"
-    },
-    "principle-separate-before-serializing-shared-state": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
-      "skillFolderHash": "15bc5fb33e9b5848d3400857ebeac175044dc6c8",
-      "installedAt": "2026-11-08T08:29:16.616Z",
-      "updatedAt": "2026-11-23T15:04:04.552Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-sequence-verifiable-units": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-sequence-verifiable-units/SKILL.md",
-      "skillFolderHash": "af35037d5f04bacc0654b6e05732d7ca37ff3023",
-      "installedAt": "2026-11-08T08:29:16.616Z",
-      "updatedAt": "2026-11-23T15:04:04.630Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-subtract-before-you-add": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-subtract-before-you-add/SKILL.md",
-      "skillFolderHash": "760f5b131e920c0e9914a0ef8cb4b875918af31a",
-      "installedAt": "2026-11-08T08:29:16.616Z",
-      "updatedAt": "2026-11-08T08:29:16.616Z"
-    },
-    "principle-test-behavior-not-implementation": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-test-behavior-not-implementation/SKILL.md",
-      "skillFolderHash": "76d920dd320db21e8e8bc2a316554acfb1d23263",
-      "installedAt": "2026-11-08T08:29:16.617Z",
-      "updatedAt": "2026-11-23T15:04:04.708Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "principle-type-system-discipline": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/principle-type-system-discipline/SKILL.md",
-      "skillFolderHash": "5847636501d4a92dc1173a30fc09475fe22fbbca",
-      "installedAt": "2026-11-08T08:29:16.617Z",
-      "updatedAt": "2026-11-23T15:04:04.786Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "recall": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/recall/SKILL.md",
-      "skillFolderHash": "c5d1f5b7ce64805aa9f270ac1250bba992807f11",
-      "installedAt": "2026-11-08T08:29:16.617Z",
-      "updatedAt": "2026-11-23T15:04:04.869Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "reflect": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/reflect/SKILL.md",
-      "skillFolderHash": "bbe230b906762ce402a090ec99008e25ae6172c6",
-      "installedAt": "2026-11-08T08:29:16.617Z",
-      "updatedAt": "2026-11-23T15:04:04.954Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "setup-pstack": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/setup-pstack/SKILL.md",
-      "skillFolderHash": "33393492e19dd18116f6dfec14dd9b25e51b9cf0",
-      "installedAt": "2026-11-08T08:29:16.617Z",
-      "updatedAt": "2026-11-23T15:04:05.035Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "sharpen": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/sharpen/SKILL.md",
-      "skillFolderHash": "672ef555c7b4c24b4a5bd016647c5d836a1d6aa6",
-      "installedAt": "2026-11-08T08:29:16.618Z",
-      "updatedAt": "2026-11-23T15:04:05.112Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "show-me-your-work": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/show-me-your-work/SKILL.md",
-      "skillFolderHash": "d2868f87767e9fb2de3dfaa5b4c8e521cd4b2dbc",
-      "installedAt": "2026-11-08T08:29:16.618Z",
-      "updatedAt": "2026-11-23T15:04:05.224Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "statechart": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/statechart/SKILL.md",
-      "skillFolderHash": "d3d60f78916e8c17a598c39738e45ab419603f06",
-      "installedAt": "2026-11-08T08:29:16.618Z",
-      "updatedAt": "2026-11-23T15:04:08.194Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "swarm": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/swarm/SKILL.md",
-      "skillFolderHash": "de635ea208314e54964ced817763ecf34c63aa33",
-      "installedAt": "2026-11-08T08:29:16.619Z",
-      "updatedAt": "2026-11-23T15:04:08.276Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "tdd": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/tdd/SKILL.md",
-      "skillFolderHash": "1064da72ceca07bf7f36bddebada585bb59da7bc",
-      "installedAt": "2026-11-08T08:29:16.619Z",
-      "updatedAt": "2026-11-08T08:29:16.619Z"
-    },
-    "teach": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/teach/SKILL.md",
-      "skillFolderHash": "f8530de72921e487b8b1e5d53a0f7867d31d6053",
-      "installedAt": "2026-11-08T08:29:16.619Z",
-      "updatedAt": "2026-11-23T15:04:08.360Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "technical-writing": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/technical-writing/SKILL.md",
-      "skillFolderHash": "545f2339fc1812c1b8343dec8937054a0dc29155",
-      "installedAt": "2026-11-08T08:29:16.619Z",
-      "updatedAt": "2026-11-23T15:04:08.446Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "typescript-best-practices": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/typescript-best-practices/SKILL.md",
-      "skillFolderHash": "1ccca3c7c0d358c0cd5edd313cd03a31fc75ee5f",
-      "installedAt": "2026-11-08T08:29:16.619Z",
-      "updatedAt": "2026-11-08T08:29:16.619Z"
-    },
-    "unslop": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/unslop/SKILL.md",
-      "skillFolderHash": "3319d5baa095167501a128703a008446dd099d0c",
-      "installedAt": "2026-11-08T08:29:16.620Z",
-      "updatedAt": "2026-11-23T15:04:08.531Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "why": {
-      "source": "backnotprop/pstack",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "skillPath": "skills/why/SKILL.md",
-      "skillFolderHash": "2608dc2d93794dd7060b826b81b6da0be6bc673c",
-      "installedAt": "2026-11-08T08:29:16.620Z",
-      "updatedAt": "2026-11-23T15:04:08.618Z",
-      "commit": "c3464c11c60b1352d5e8f5f0428a3a6943837568"
-    },
-    "projektor": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/external-information/skills/projektor/SKILL.md",
-      "skillFolderHash": "bcc7b95a1ecc05363dd9b4a4f8088ed583e0bc7f",
-      "installedAt": "2026-11-10T15:17:48.783Z",
-      "updatedAt": "2026-11-23T15:04:55.476Z"
-    },
-    "js-coding": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/js-coding/SKILL.md",
-      "skillFolderHash": "e83db92b71f561a35916db717cef2588afc8d575",
-      "installedAt": "2026-11-23T15:04:55.472Z",
-      "updatedAt": "2026-11-23T15:04:55.472Z"
-    },
-    "js-test": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/js-test/SKILL.md",
-      "skillFolderHash": "1255c7a73a0c9a507e060d949fa54a6179e430a0",
-      "installedAt": "2026-11-23T15:04:55.473Z",
-      "updatedAt": "2026-11-23T15:04:55.473Z"
-    },
-    "mbt-coding": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/mbt-coding/SKILL.md",
-      "skillFolderHash": "57849b65d02e2942019c398cbf2edc386e62ec4a",
-      "installedAt": "2026-11-23T15:04:55.474Z",
-      "updatedAt": "2026-11-23T15:04:55.474Z"
-    },
-    "mbt-test": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/mbt-test/SKILL.md",
-      "skillFolderHash": "9b3adccb34b0bb9428a296149b4f698c5e2cf545",
-      "installedAt": "2026-11-23T15:04:55.474Z",
-      "updatedAt": "2026-11-23T15:04:55.474Z"
-    },
-    "rust-coding": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/rust-coding/SKILL.md",
-      "skillFolderHash": "dc300f8a6fe787889110e7db895fbaa7112cfbaa",
-      "installedAt": "2026-11-23T15:04:55.479Z",
-      "updatedAt": "2026-11-23T15:04:55.479Z"
-    },
-    "rust-test": {
-      "source": "totto2727-org/agent",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/totto2727-org/agent.git",
-      "commit": "81b286e12181951bdb3181b39a9aab6d8db16e92",
-      "skillPath": "plugins/totto2727-coding/skills/rust-test/SKILL.md",
-      "skillFolderHash": "142ffe7dca396abede6e031c34408adc9ba0e7c2",
-      "installedAt": "2026-11-23T15:04:55.479Z",
-      "updatedAt": "2026-11-23T15:04:55.479Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -787,5 +17,818 @@
     "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "architect": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.605Z",
+      "skillFolderHash": "d159ed73993cb3eb680bc93367775464f8621d92",
+      "skillPath": "plugins/totto2727-engineering/skills/architect/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.419Z"
+    },
+    "arena": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.606Z",
+      "skillFolderHash": "583570c6058f792daa10d61e2d36779103efee36",
+      "skillPath": "plugins/totto2727-engineering/skills/arena/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.424Z"
+    },
+    "audit-english-docs": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.281Z",
+      "skillFolderHash": "3529da032340251f24e971a6af7f9742dff0140f",
+      "skillPath": "plugins/totto2727-documentation/skills/audit-english-docs/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.403Z"
+    },
+    "automate-me": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.606Z",
+      "skillFolderHash": "bb33826dee30f5b29f5698feedc18a5c70dc17cc",
+      "skillPath": "plugins/totto2727-workflow/skills/automate-me/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.520Z"
+    },
+    "benchmark-checklist": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.606Z",
+      "skillFolderHash": "bd88d8ff0da4d32274b823ea39c2068a3035154f",
+      "skillPath": "plugins/totto2727-verification/skills/benchmark-checklist/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.509Z"
+    },
+    "blast-radius": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.607Z",
+      "skillFolderHash": "0da8ce704c638c1cb21984f0bbfc7047d7954332",
+      "skillPath": "plugins/totto2727-engineering/skills/blast-radius/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.425Z"
+    },
+    "bro": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.607Z",
+      "skillFolderHash": "b6582825eb3f844f9358abaa39c4f85cec2d01bc",
+      "skillPath": "plugins/totto2727-communication/skills/bro/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.377Z"
+    },
+    "cloudflare-ai": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-10-17T15:31:49.225Z",
+      "skillFolderHash": "b5601a720c2147566466908dd47cb03804a927b1",
+      "skillPath": "plugins/totto2727-external-information/skills/cloudflare-ai/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.438Z"
+    },
+    "correct": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.607Z",
+      "skillFolderHash": "cd2d46247c20a3f8554e8279058cbb366b764a9f",
+      "skillPath": "plugins/totto2727-engineering/skills/correct/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.426Z"
+    },
+    "create-formal-verification-skill": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.607Z",
+      "skillFolderHash": "c59caf8d0cdd030e37b7fb1bf655be922d05e0cb",
+      "skillPath": "plugins/totto2727-verification/skills/create-formal-verification-skill/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.510Z"
+    },
+    "create-verification-skill": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.608Z",
+      "skillFolderHash": "402daff17d7799dfa078d59138836349f30d6160",
+      "skillPath": "plugins/totto2727-verification/skills/create-verification-skill/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.511Z"
+    },
+    "decision-model": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-10-17T15:31:49.230Z",
+      "skillFolderHash": "b9e22088ac17c5af4a7970de54be22b8ec327373",
+      "skillPath": "plugins/totto2727-external-information/skills/decision-model/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.439Z"
+    },
+    "diagram-design": {
+      "commit": "d493a68c765801dc4dd656f023d30534df41f51a",
+      "installedAt": "2026-11-24T14:01:31.134Z",
+      "skillFolderHash": "f769500ddd559f580f35557c23f62a74224f321a",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "source": "cathrynlavery/diagram-design",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
+      "updatedAt": "2026-12-06T09:11:37.728Z"
+    },
+    "doc-search": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-10-17T15:31:49.230Z",
+      "skillFolderHash": "af0e720330df7501345f6075e9c9f9f2a3d39143",
+      "skillPath": "plugins/totto2727-external-information/skills/doc-search/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.440Z"
+    },
+    "domain-type-modeling": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.303Z",
+      "skillFolderHash": "b2c89cc0c1dcb7e4292f5517c2db1f39ecbd3243",
+      "skillPath": "plugins/totto2727-knowledge/skills/domain-type-modeling/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.448Z"
+    },
+    "figure-it-out": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.608Z",
+      "skillFolderHash": "48b4e47103413741b05f49e1ef6bc9c55e32c015",
+      "skillPath": "plugins/totto2727-engineering/skills/figure-it-out/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.427Z"
+    },
+    "git-excludes": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.304Z",
+      "skillFolderHash": "c189d0fd5c2e7cc10c84967d0b013ef63c38272d",
+      "skillPath": "plugins/totto2727-knowledge/skills/git-excludes/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.452Z"
+    },
+    "how": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.608Z",
+      "skillFolderHash": "a776099b0c045bfdf255c5087f213342a57deb4d",
+      "skillPath": "plugins/totto2727-communication/skills/how/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.382Z"
+    },
+    "in-your-own-words": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.608Z",
+      "skillFolderHash": "8e73d9201876971cdc6145ba2e5b685bdaddd14f",
+      "skillPath": "plugins/totto2727-communication/skills/in-your-own-words/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.384Z"
+    },
+    "interrogate": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.608Z",
+      "skillFolderHash": "4712c14c7f7db343234a203b7fdb795749f7c2d0",
+      "skillPath": "plugins/totto2727-engineering/skills/interrogate/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.427Z"
+    },
+    "ketchup": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.609Z",
+      "skillFolderHash": "451997390f57d09baefea8487def279c5dfc0bef",
+      "skillPath": "plugins/totto2727-communication/skills/ketchup/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.389Z"
+    },
+    "ketchup-video": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.609Z",
+      "skillFolderHash": "1978af9445f6380b7014d8ad8a4e8e07e6ce6b14",
+      "skillPath": "plugins/totto2727-communication/skills/ketchup-video/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.391Z"
+    },
+    "maintain-formal-verification-skill": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.609Z",
+      "skillFolderHash": "e0f7ff81e8d4bfc3baa2f48c927a42316321bc22",
+      "skillPath": "plugins/totto2727-verification/skills/maintain-formal-verification-skill/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.512Z"
+    },
+    "maintain-verification-skill": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.609Z",
+      "skillFolderHash": "2f11a25174e5b704fdd9aec3d2fad87646835e70",
+      "skillPath": "plugins/totto2727-verification/skills/maintain-verification-skill/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.513Z"
+    },
+    "manage-project-tasks": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.337Z",
+      "skillFolderHash": "3fd4a5e5e3f2b0d05d022a184901ba52ef7f3349",
+      "skillPath": "plugins/totto2727-workflow/skills/manage-project-tasks/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.521Z"
+    },
+    "modern-web-guidance": {
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "installedAt": "2026-11-24T14:01:09.634Z",
+      "skillFolderHash": "c26284739d4cb94083277681a82e6a8dd8436ed6",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "updatedAt": "2026-12-06T09:11:34.532Z"
+    },
+    "no-comments": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.610Z",
+      "skillFolderHash": "e9a506c651f63ec4db2fea7a939a85b4e9b1733b",
+      "skillPath": "plugins/totto2727-engineering/skills/no-comments/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.428Z"
+    },
+    "poteto-help": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.611Z",
+      "skillFolderHash": "6202946676e061f8616d83d44364df7ae4e4d9cf",
+      "skillPath": "plugins/totto2727-workflow/skills/poteto-help/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.522Z"
+    },
+    "poteto-mode": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.611Z",
+      "skillFolderHash": "4502ea9df442b89d5613f5c025dec4d839a5d948",
+      "skillPath": "plugins/totto2727-workflow/skills/poteto-mode/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.523Z"
+    },
+    "principle-attack-the-premise": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.611Z",
+      "skillFolderHash": "b472bdcc0ccbe0784a54939306f6d71cb5d7e02d",
+      "skillPath": "plugins/totto2727-principle/skills/principle-attack-the-premise/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.455Z"
+    },
+    "principle-boundary-discipline": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.612Z",
+      "skillFolderHash": "211a9aa06beb750caee389dd4ec0cf385adbed59",
+      "skillPath": "plugins/totto2727-principle/skills/principle-boundary-discipline/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.456Z"
+    },
+    "principle-build-the-lever": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.612Z",
+      "skillFolderHash": "e9562d555add9da5fec2cba70ed09dfb40a08df7",
+      "skillPath": "plugins/totto2727-principle/skills/principle-build-the-lever/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.457Z"
+    },
+    "principle-encode-lessons-in-structure": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.612Z",
+      "skillFolderHash": "f76d6fe26e212bf5b98c6598d7c95a11b3fdea7a",
+      "skillPath": "plugins/totto2727-principle/skills/principle-encode-lessons-in-structure/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.458Z"
+    },
+    "principle-exhaust-the-design-space": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.613Z",
+      "skillFolderHash": "15ea38aaf8fb9fa42e171d21154265e6e43c27a8",
+      "skillPath": "plugins/totto2727-principle/skills/principle-exhaust-the-design-space/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.459Z"
+    },
+    "principle-experience-first": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.613Z",
+      "skillFolderHash": "540838c8ed7a3534862136184e0b64f790b45420",
+      "skillPath": "plugins/totto2727-principle/skills/principle-experience-first/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.463Z"
+    },
+    "principle-explain-the-number": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.613Z",
+      "skillFolderHash": "60703794471177317507ead8cbe4d6b3b43017be",
+      "skillPath": "plugins/totto2727-principle/skills/principle-explain-the-number/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.464Z"
+    },
+    "principle-fix-root-causes": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.613Z",
+      "skillFolderHash": "53d8842df0ad3d1bd65f8aaa2d14db932efd2255",
+      "skillPath": "plugins/totto2727-principle/skills/principle-fix-root-causes/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.465Z"
+    },
+    "principle-foundational-thinking": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.613Z",
+      "skillFolderHash": "0c9bcf35a115bcfc91933d7807f4694ff38d7344",
+      "skillPath": "plugins/totto2727-principle/skills/principle-foundational-thinking/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.466Z"
+    },
+    "principle-guard-the-context-window": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.614Z",
+      "skillFolderHash": "7863f5d8cd4fa9329f05f4acc43dae0d6fd74f30",
+      "skillPath": "plugins/totto2727-principle/skills/principle-guard-the-context-window/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.467Z"
+    },
+    "principle-laziness-protocol": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.614Z",
+      "skillFolderHash": "620b4b76fb34232ddb2e6343c531a479da688177",
+      "skillPath": "plugins/totto2727-principle/skills/principle-laziness-protocol/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.472Z"
+    },
+    "principle-make-operations-idempotent": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.614Z",
+      "skillFolderHash": "c1d2925f6107d06cf608124e6033f70924f99607",
+      "skillPath": "plugins/totto2727-principle/skills/principle-make-operations-idempotent/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.473Z"
+    },
+    "principle-migrate-callers-then-delete-legacy-apis": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.614Z",
+      "skillFolderHash": "af136242f0538ed3e0e6b88ed2d95fbfd32702a5",
+      "skillPath": "plugins/totto2727-principle/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.474Z"
+    },
+    "principle-minimize-reader-load": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.615Z",
+      "skillFolderHash": "0cb1d04b0723359212cbefec05078afca5f08079",
+      "skillPath": "plugins/totto2727-principle/skills/principle-minimize-reader-load/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.479Z"
+    },
+    "principle-model-the-domain": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.615Z",
+      "skillFolderHash": "d068bb0a6b94946c7b1ae97d4426a72cf8447164",
+      "skillPath": "plugins/totto2727-principle/skills/principle-model-the-domain/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.484Z"
+    },
+    "principle-never-block-on-the-human": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.615Z",
+      "skillFolderHash": "9cc70fefb59524144b802a0b6688849b16e08413",
+      "skillPath": "plugins/totto2727-principle/skills/principle-never-block-on-the-human/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.489Z"
+    },
+    "principle-outcome-oriented-execution": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.615Z",
+      "skillFolderHash": "01945760f907ab1cf7802a2b43a155d8127d6170",
+      "skillPath": "plugins/totto2727-principle/skills/principle-outcome-oriented-execution/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.490Z"
+    },
+    "principle-preserve-verification-integrity": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.322Z",
+      "skillFolderHash": "590559682544745a111c1f4f8e3aedc8ab8818d4",
+      "skillPath": "plugins/totto2727-principle/skills/principle-preserve-verification-integrity/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.491Z"
+    },
+    "principle-prove-it-works": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.615Z",
+      "skillFolderHash": "94a8cc6c1ac4abbf879f45d67e104108d94a051f",
+      "skillPath": "plugins/totto2727-principle/skills/principle-prove-it-works/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.491Z"
+    },
+    "principle-redesign-from-first-principles": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.616Z",
+      "skillFolderHash": "cb97b66e5fb23b6cd0617f6cc8057ee622954957",
+      "skillPath": "plugins/totto2727-principle/skills/principle-redesign-from-first-principles/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.492Z"
+    },
+    "principle-separate-before-serializing-shared-state": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.616Z",
+      "skillFolderHash": "c7ad00d4b4be8f70df11e13022da7d6e360786e2",
+      "skillPath": "plugins/totto2727-principle/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.493Z"
+    },
+    "principle-sequence-verifiable-units": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.616Z",
+      "skillFolderHash": "2b835af2b849b99dad36f749f16cc13192fa3358",
+      "skillPath": "plugins/totto2727-principle/skills/principle-sequence-verifiable-units/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.494Z"
+    },
+    "principle-subtract-before-you-add": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.616Z",
+      "skillFolderHash": "64e6371b82a4d8629619bb914647d0e80b3a763f",
+      "skillPath": "plugins/totto2727-principle/skills/principle-subtract-before-you-add/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.495Z"
+    },
+    "principle-test-behavior-not-implementation": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.617Z",
+      "skillFolderHash": "5a6cab41a29e70d63b4a0050b1f5d0279c9b28d9",
+      "skillPath": "plugins/totto2727-principle/skills/principle-test-behavior-not-implementation/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.496Z"
+    },
+    "principle-track-fork-divergence": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.328Z",
+      "skillFolderHash": "b25d098047e89b301911cb90b6f34e53c0c0b4ab",
+      "skillPath": "plugins/totto2727-principle/skills/principle-track-fork-divergence/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.501Z"
+    },
+    "principle-type-system-discipline": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.617Z",
+      "skillFolderHash": "0e673a77ea06439932debec27734362841ad47ba",
+      "skillPath": "plugins/totto2727-principle/skills/principle-type-system-discipline/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.502Z"
+    },
+    "principle-use-standard-format-types": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.329Z",
+      "skillFolderHash": "171c459c92862ad80208ed28e904a7b979e1d9a8",
+      "skillPath": "plugins/totto2727-principle/skills/principle-use-standard-format-types/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.503Z"
+    },
+    "projektor": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-10T15:17:48.783Z",
+      "skillFolderHash": "e57ce52065bc003d6b59f30a0a57f41c6ec2fbe8",
+      "skillPath": "plugins/totto2727-external-information/skills/projektor/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.441Z"
+    },
+    "recall": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.617Z",
+      "skillFolderHash": "b41493a0d49ea42f5f781727facc1baca2b05e82",
+      "skillPath": "plugins/totto2727-workflow/skills/recall/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.524Z"
+    },
+    "reflect": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.617Z",
+      "skillFolderHash": "6597e7ec95fd93a7443619ef610e845aed1feba6",
+      "skillPath": "plugins/totto2727-workflow/skills/reflect/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.524Z"
+    },
+    "reframe": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-24T13:31:07.562Z",
+      "skillFolderHash": "a1f7b1d5cacaf66f48668b9b788843185f00750c",
+      "skillPath": "plugins/totto2727-communication/skills/reframe/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.394Z"
+    },
+    "scheduling": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.304Z",
+      "skillFolderHash": "abd8109691fbfff671c575e1aab111b95c97502e",
+      "skillPath": "plugins/totto2727-knowledge/skills/scheduling/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.453Z"
+    },
+    "setup-pstack": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.617Z",
+      "skillFolderHash": "179b008ce644dde2ca68c48075780feb5901df15",
+      "skillPath": "plugins/totto2727-workflow/skills/setup-pstack/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.525Z"
+    },
+    "sharpen": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.618Z",
+      "skillFolderHash": "374024d34eb03e879ecbe2dc2ee8c5dfa294f25d",
+      "skillPath": "plugins/totto2727-communication/skills/sharpen/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.400Z"
+    },
+    "show-me-your-work": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.618Z",
+      "skillFolderHash": "09af504fa6b5f8d0aabc737c83e199ba2a8fced6",
+      "skillPath": "plugins/totto2727-workflow/skills/show-me-your-work/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.526Z"
+    },
+    "statechart": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.618Z",
+      "skillFolderHash": "01dc09160e7ac88ed1b05f3965a3c9957c1fb39a",
+      "skillPath": "plugins/totto2727-verification/skills/statechart/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.519Z"
+    },
+    "swarm": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.619Z",
+      "skillFolderHash": "0f1b97fa3512202743b19a34651eda22e9267b29",
+      "skillPath": "plugins/totto2727-engineering/skills/swarm/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.437Z"
+    },
+    "task-runner": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.305Z",
+      "skillFolderHash": "4ffdb70a9286c28947a2c3bb5b2c03dabfd15eab",
+      "skillPath": "plugins/totto2727-knowledge/skills/task-runner/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.454Z"
+    },
+    "tdd": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.619Z",
+      "skillFolderHash": "563955a7f3a5a45df56447f680cf320c31c346b1",
+      "skillPath": "plugins/totto2727-verification/skills/tdd/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.520Z"
+    },
+    "teach": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.619Z",
+      "skillFolderHash": "bbed3fded29197c436e342e42f6af53b448a70c9",
+      "skillPath": "plugins/totto2727-communication/skills/teach/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.401Z"
+    },
+    "technical-writing": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.619Z",
+      "skillFolderHash": "34f28a0e6341ee14201e14f2ec331416cff966f5",
+      "skillPath": "plugins/totto2727-documentation/skills/technical-writing/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.408Z"
+    },
+    "totto2727-setup": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-24T13:56:14.365Z",
+      "skillFolderHash": "da16f88779b21b758d9869c51f4b6f2f4c906185",
+      "skillPath": "plugins/totto2727-tools/skills/totto2727-setup/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.508Z"
+    },
+    "typesafe-ai": {
+      "commit": "302eea662c54bca6730873fe245bec1d69ebc23d",
+      "installedAt": "2026-11-24T14:01:06.868Z",
+      "skillFolderHash": "1d7aa7574f194619b5189d96c6f79bdd4cc452f2",
+      "skillPath": "skills/typesafe-ai/SKILL.md",
+      "source": "typesafe-ai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/typesafe-ai/skills.git",
+      "updatedAt": "2026-12-06T09:11:41.021Z"
+    },
+    "unslop": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.620Z",
+      "skillFolderHash": "2fd70362ddbdf7f077df200367f5c81bc98e5948",
+      "skillPath": "plugins/totto2727-documentation/skills/unslop/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.409Z"
+    },
+    "visual-explainer": {
+      "commit": "916b21212eac7ed002d00ef5dd12695099775521",
+      "installedAt": "2026-11-23T15:32:39.261Z",
+      "skillFolderHash": "4cf4981dff7a2606557bb18cb0bdf57edffb7944",
+      "skillPath": "plugins/visual-explainer/SKILL.md",
+      "source": "nicobailon/visual-explainer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nicobailon/visual-explainer.git",
+      "updatedAt": "2026-12-06T09:11:39.543Z"
+    },
+    "visual-explainer-ja": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-23T15:33:57.347Z",
+      "skillFolderHash": "788b422cff49737e08eeabef3ebc2172476f10ce",
+      "skillPath": "plugins/totto2727-documentation/skills/visual-explainer-ja/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.410Z"
+    },
+    "web-search": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-10-17T15:31:49.235Z",
+      "skillFolderHash": "d436a7b54275184e74d58be95fd8c1011b0a2d5a",
+      "skillPath": "plugins/totto2727-external-information/skills/web-search/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.446Z"
+    },
+    "why": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-11-08T08:29:16.620Z",
+      "skillFolderHash": "2e456185213c401694e54a7db8247bbdc3cf3836",
+      "skillPath": "plugins/totto2727-communication/skills/why/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.402Z"
+    },
+    "write-adr": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.286Z",
+      "skillFolderHash": "7231e2f096e91b58c1e521730b875d3bc98bbaed",
+      "skillPath": "plugins/totto2727-documentation/skills/write-adr/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.411Z"
+    },
+    "write-agents-md": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.287Z",
+      "skillFolderHash": "18b1cb9b5ea9a837bc4b75d4150c73ef5c75a992",
+      "skillPath": "plugins/totto2727-documentation/skills/write-agents-md/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.412Z"
+    },
+    "write-readme": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.288Z",
+      "skillFolderHash": "c0613efdf477e64c17e7fc554d1a5a69d6c60e5a",
+      "skillPath": "plugins/totto2727-documentation/skills/write-readme/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.417Z"
+    },
+    "write-skill": {
+      "commit": "fe52712f102bde7eae36896ca1e3d91bc20efc9f",
+      "installedAt": "2026-12-05T04:14:53.289Z",
+      "skillFolderHash": "572bc4a9e84f2baa325d38648f8528f42603e1d6",
+      "skillPath": "plugins/totto2727-documentation/skills/write-skill/SKILL.md",
+      "source": "totto2727-org/agent",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/totto2727-org/agent.git",
+      "updatedAt": "2026-12-06T09:11:32.418Z"
+    }
+  },
+  "version": 3
 }
