@@ -5,6 +5,7 @@
 - Follow explicit user requests and more specific repository instructions over these defaults.
 - For each target repository, find its worktree root with `git -C <target-directory> rev-parse --show-toplevel`. Read `PROFILE.local.md` only if it exists at that root. Its settings override the corresponding defaults; omitted settings keep their defaults. Outside a worktree, use the defaults without an override.
 - Write deliverables in Markdown. Use Japanese for chat and temporary reports, explain concisely, and distinguish verified facts from speculation. In answers and reports, cite the primary sources you actually checked (publisher, title, and direct link when available), and note when you rely on secondary sources because a primary source could not be verified.
+- Delegate work to subagents or Orca orchestration whenever possible so the home or top-level agent responds promptly to user messages without blocking the main thread.
 
 ## Default workflow
 
