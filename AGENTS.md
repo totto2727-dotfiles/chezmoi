@@ -8,6 +8,7 @@
 - Delegate work to subagents or Orca orchestration whenever possible so the home or top-level agent responds promptly to user messages without blocking the main thread.
 - Execute reversible local work autonomously without unnecessary confirmation; confirm before destructive, irreversible, or externally visible actions.
 - Preserve verification integrity: fix root causes instead of weakening tests, linters, or checks; do not alter CI or submodule configuration to work around unpublished dependencies; if a temporary exception is needed during a waiting period, leave an explicit removal TODO.
+- Do not apply meaningless workarounds solely to silence or bypass lint rules (such as `Option.getOrNull(Option.none<AbortSignal>())` or `await Promise.resolve()`). If a lint error can be resolved by refactoring, apply the refactoring regardless of scale; otherwise, when the rule genuinely conflicts with an external API contract or valid requirement, disable the rule locally with a clear, rational reason.
 - Avoid redundant comments that restate the code and avoid casual lint suppressions; document only non-obvious invariants or external constraints.
 - Place shared ignore rules in `.gitignore`, repository-local personal ignores (such as `PROFILE.local.md` or scratch files) in `info/exclude`, and personal global ignores in `core.excludesFile` (see [Git's ignore rules](https://git-scm.com/docs/gitignore)). In a linked worktree, resolve `info/exclude` with `git rev-parse --path-format=absolute --git-path info/exclude`.
 
