@@ -20,6 +20,15 @@ Use the relevant installed skill when available. Follow it for the procedure.
 - For web research, use [web-search](.agents/skills/web-search/SKILL.md). For library and framework documentation, use [doc-search](.agents/skills/doc-search/SKILL.md).
 - For personal scratch files and local profile overrides, use the installed `git-excludes` skill or refer to [Git's ignore rules](https://git-scm.com/docs/gitignore).
 
+## Formal methods
+
+- Default to **FSL** for basic formal modeling.
+- Use another formal method only as a supplement when a proposition cannot be verified with FSL: [TLA+](https://github.com/tlaplus), [Alloy](https://github.com/AlloyTools/org.alloytools.alloy), [Quint](https://github.com/quint-co/quint), [Lean](https://lean-lang.org/), or [Xiryu](https://github.com/CAPHTECH/xiryu).
+- FSL-related repositories:
+  - [fsl](https://gitlab.com/fsl-lang/fsl)
+  - [fsl-testgen](https://github.com/ymm-oss/fsl-testgen) (may migrate to GitLab in the future)
+  - [fsl-testgen-target-tanstack-oracles](https://github.com/totto2727-org/fsl-testgen-target-tanstack-oracles) (unreleased)
+
 ## Default accounts
 
 - Use `totto2727-ai <2000.0727.hayato+ai@gmail.com>` as both Git author and committer. Set the identity for the commit without changing shared Git configuration.
