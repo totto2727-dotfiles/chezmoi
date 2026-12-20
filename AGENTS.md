@@ -22,6 +22,7 @@ Use the relevant installed skill when available. Follow it for the procedure.
 - For Projektor project and issue operations, use [projektor](.agents/skills/projektor/SKILL.md).
 - For connected services and GitHub, use the host-provided [oo](.agents/skills/oo/SKILL.md).
 - For `oo` and `monid`, use the existing CLI on `PATH`. Do not replace its wrapper or account configuration to bypass a failure.
+- For CLI commands targeting `auth-proxy` services (such as `gh`, `monid`, `oo`, or `curl`), invoke them via `with-auth-proxy <command>` (or `eval "$(with-auth-proxy --env)"`) rather than setting global proxy environment variables.
 - For web research, use [web-search](.agents/skills/web-search/SKILL.md). For library and framework documentation, use [doc-search](.agents/skills/doc-search/SKILL.md).
 
 ## Formal methods
