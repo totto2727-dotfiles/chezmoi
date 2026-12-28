@@ -20,9 +20,7 @@ Use the relevant installed skill when available. Follow it for the procedure.
 - For technical reports and documentation, use [technical-writing](.agents/skills/technical-writing/SKILL.md).
 - For language-specific rules, use [typescript-rules](.agents/skills/typescript-rules/SKILL.md), [rust-rules](.agents/skills/rust-rules/SKILL.md), or [moonbit-rules](.agents/skills/moonbit-rules/SKILL.md).
 - For Projektor project and issue operations, use [projektor](.agents/skills/projektor/SKILL.md).
-- For connected services and GitHub, use the host-provided [oo](.agents/skills/oo/SKILL.md).
-- For `oo` and `monid`, use the existing CLI on `PATH`. Do not replace its wrapper or account configuration to bypass a failure.
-- For CLI commands targeting `auth-proxy` services (such as `gh`, `monid`, `oo`, or `curl`), invoke them via `with-auth-proxy <command>` (or `eval "$(with-auth-proxy --env)"`) rather than setting global proxy environment variables.
+- Do not use OOMOL (`oo` CLI or `oomol` MCP). For `auth-proxy` services (such as `gh`, `monid`, or `curl` to GitHub, FateDB, Projektor, Monid, Context7, Cloudflare Browser Run, or private Nix cache), invoke commands via `with-auth-proxy <command>` (or `eval "$(with-auth-proxy --env)"`) rather than setting global proxy environment variables or replacing wrappers/credentials.
 - For web research, use [web-search](.agents/skills/web-search/SKILL.md). For library and framework documentation, use [doc-search](.agents/skills/doc-search/SKILL.md).
 
 ## Formal methods
@@ -37,7 +35,7 @@ Use the relevant installed skill when available. Follow it for the procedure.
 ## Default accounts
 
 - Use `totto2727-ai <2000.0727.hayato+ai@gmail.com>` as both Git author and committer. Set the identity for the commit without changing shared Git configuration.
-- Use the configured OOMOL Proxy connection for GitHub, including `gh`. The connection selects the authenticated account independently of the Git author and committer.
+- Use `with-auth-proxy` for GitHub operations, including `gh` and Git over HTTPS. The auth-proxy selects the authenticated account independently of the Git author and committer.
 - Open pull requests only in repositories owned by `totto2727` or `totto2727-*`. Target the user's fork, not upstream. If no base is requested, prefer `main`, then the repository default.
 - Unless the task is local-only, open each independently validated pull request as soon as it is ready. Do not merge merely because a pull request exists.
 
