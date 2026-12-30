@@ -23,6 +23,15 @@ Use the relevant installed skill when available. Follow it for the procedure.
 - Do not use OOMOL (`oo` CLI or `oomol` MCP). For `auth-proxy` services (such as `gh`, `monid`, or `curl` to GitHub, FateDB, Projektor, Monid, Context7, Cloudflare Browser Run, or private Nix cache), invoke commands via `with-auth-proxy <command>` (or `eval "$(with-auth-proxy --env)"`) rather than setting global proxy environment variables or replacing wrappers/credentials.
 - For web research, use [web-search](.agents/skills/web-search/SKILL.md). For library and framework documentation, use [doc-search](.agents/skills/doc-search/SKILL.md).
 
+## High-speed development workflow
+
+- Eliminate idle time; keep development work moving continuously.
+- Separate integration from active development. Account for dependencies and conflicts, but never block development while integration runs. Run heavy or release verification asynchronously in the background and land verified changes into the target base branch or PR integration branch asynchronously (batching compatible changes when clean).
+- Keep development-branch verification fast and lightweight, delegating heavy checks to the integrator; still implement and run the minimal E2E checks needed to verify new behavior.
+- Treat remote CI/CD strictly as a final guard right before human approval, never as a reason to wait idle. Integrate and run all required verification locally before publishing (skipping checks that are clearly excessive for the weight and scope of the change is permitted).
+- Record whether a repository requires pull requests in its local `PROFILE.local.md` (ignored via `info/exclude`). When unspecified, publish the integrated result as a pull request; repositories marked as not requiring pull requests (such as Tsukuyomi or bot configuration repositories) may land integrated results directly after local verification.
+- Whenever this flow breaks down (for example, development verification becomes slow or integration into the target base/PR branch falls behind), prioritize removing that bottleneck.
+
 ## Formal methods
 
 - Default to **FSL** for basic formal modeling.
@@ -37,7 +46,7 @@ Use the relevant installed skill when available. Follow it for the procedure.
 - Use `totto2727-ai <2000.0727.hayato+ai@gmail.com>` as both Git author and committer. Set the identity for the commit without changing shared Git configuration.
 - Use `with-auth-proxy` for GitHub operations, including `gh` and Git over HTTPS. The auth-proxy selects the authenticated account independently of the Git author and committer.
 - Open pull requests only in repositories owned by `totto2727` or `totto2727-*`. Target the user's fork, not upstream. If no base is requested, prefer `main`, then the repository default.
-- Unless the task is local-only, open each independently validated pull request as soon as it is ready. Do not merge merely because a pull request exists.
+- Unless the task is local-only or PROFILE.local.md / repository instructions specify direct integration without pull requests, publish the integrated result as a pull request once validated locally. Do not merge merely because a pull request exists.
 
 For task assignment in the `projektor` workspace only:
 
